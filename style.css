@@ -1,0 +1,156 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    font-family: "Arial", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+    position: relative;
+  }
+  
+  .card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(0,0,0,0.2);
+    z-index: 10;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* fade-in для текста */
+  h1, .message, .dates {
+    opacity: 0;
+    transition: opacity 2s;
+  }
+  
+  /* Canvas на весь экран, под card */
+  canvas#hearts {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1;
+  }
+  
+  /* Дополнительно: пионы на фоне */
+  body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://i.ibb.co/ZYW3VTp/pion.png') no-repeat center center;
+    background-size: cover;
+    opacity: 0.2; /* прозрачность фона, чтобы текст был читаем */
+    z-index: 0;
+  }
+  
+  
+  
+  
+  .message {
+    font-size: 18px;
+    margin: 20px 0;
+  }
+  
+  .dates {
+    margin-top: 20px;
+  }
+  
+  .dates h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #48b63e;
+  }
+  
+  .dates ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .dates li {
+    margin: 5px 0;
+    font-size: 16px;
+  }
+  
+  .fade-in {
+    animation: fadeIn 1s forwards;
+  }
+  
+  .fade-out {
+    animation: fadeOut 1s forwards;
+  }
+  
+  @keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+  }
+  
+  @keyframes fadeOut {
+    from {opacity: 1;}
+    to {opacity: 0;}
+  }
+  
+  .lesbian-text {
+    background: linear-gradient(
+      to bottom, 
+      #D52D00, /* темно-розовый */
+      #FF9A56, /* светло-розовый/оранжевый */
+      #FFFFFF, /* белый */
+      #dba5e2, /* светло-оранжевый */
+      #dd3ed0  /* темно-оранжевый */
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+  }
+  
+  #chat-quotes {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 18px;
+    font-weight: bold;
+    color: #FF6F61;
+    text-align: center;
+    z-index: 10;
+    pointer-events: none;
+  }
+  
+  #support-msg {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255,255,255,0.8);
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-weight: bold;
+    color: #FF6F61;
+    text-align: center;
+    z-index: 10;
+  }
+
+  #surprise-btn {
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    top: calc(50% + 200px); /* подвинуть ниже центра, под открытку */
+    z-index: 10;
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    color: black;
+  }
+    

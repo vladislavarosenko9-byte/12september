@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>С Днём Рождения!</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background-color: #ffeef0;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    #card-container {
+      width: 500px;
+      margin: 40px auto;
+      text-align: center;
+    }
+
+    .card {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      margin: 0 auto;
+    }
+
+    .lesbian-text {
+      background: linear-gradient(90deg, #D62E00, #FF9A76, #FFB2DD);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    #support-msg, #surprise-msg {
+      font-size: 20px;
+      margin-top: 10px;
+      opacity: 0;
+      transition: opacity 1s;
+    }
+
+    #support-msg {
+      color: #FF69B4;
+    }
+
+    #surprise-msg {
+      color: #000000;
+    }
+
+    #surprise-btn {
+      display: block;
+      margin: 40px auto 0 auto;
+      padding: 10px 20px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .dates {
+      margin-top: 20px;
+      text-align: left;
+    }
+
+    .dates ul {
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div id="card-container">
+    <div class="card">
+      <h1>С Днём Рождения, <span class="lesbian-text">ЧУРОЧКА!!!</span> ❤️</h1>
+      <p class="message">
+        Ты для меня самый дорогой человек.<br>  
+        Спасибо за каждый момент, что мы вместе ✨
+      </p>
+      <div id="chat-quotes"></div>
+      <div id="support-msg">
+        Милая, отдыхай и знай, что я всегда рядом ❤️
+      </div>
+      
+      <button id="surprise-btn">Сюрприз!</button>
+    
+      <div id="surprise-msg">
+        Я любил моменты, когда мы каждый день играли в DBD и смеялись в голосину ❤️
+      </div>
+
+      <div class="dates">
+        <h2>Наши важные даты</h2>
+        <ul>
+          <li>🌸 День знакомства — 11 марта 25 года</li>
+          <li>💌 Твоя Дата Рождения — 12 сентября 2007 года</li>
+          <li>❤️ Стали вместе — 30 марта 25 года</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="hearts"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
+
