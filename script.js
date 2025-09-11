@@ -87,7 +87,43 @@ setTimeout(() => {
     document.getElementById('support-msg').style.opacity = 1;
   }, 1000);
   
-
+  const compliments = [
+    "Ты красивая ❤️",
+    "Я тебя люблю 💖",
+    "Ты шедевральная ✨",
+    "Моя красотка 😘",
+    "Ты лучшая 🌸",
+    "Ты восхитительная 🌟"
+  ];
+  
+  function createCompliment() {
+      const div = document.createElement("div");
+      div.textContent = compliments[Math.floor(Math.random() * compliments.length)];
+      div.style.position = "fixed";
+      div.style.left = Math.random() * window.innerWidth + "px";
+      div.style.top = Math.random() * window.innerHeight + "px";
+      div.style.fontSize = (14 + Math.random() * 16) + "px";
+      div.style.fontWeight = "bold";
+      div.style.color = "rgba(255,255,255,0.8)";
+      div.style.pointerEvents = "none";
+      div.style.zIndex = 20;
+      document.body.appendChild(div);
+  
+      // анимация плавного появления и исчезновения
+      div.style.transition = "all 3s ease-out";
+      setTimeout(() => {
+          div.style.top = (parseFloat(div.style.top) - 100) + "px";
+          div.style.opacity = 0;
+      }, 50);
+  
+      setTimeout(() => {
+          div.remove();
+      }, 3000);
+  }
+  
+  // создаём надписи каждые 0.5-1.5 секунд
+  setInterval(createCompliment, 700);
+  
   
 setInterval(showQuote, 5000); // каждые 5 секунд появляется новая фраза
 setInterval(createHeart, 300);

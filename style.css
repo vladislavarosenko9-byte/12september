@@ -1,16 +1,17 @@
 html, body {
-    margin: 0;
-    padding: 0;
-    height: 100%;
-    width: 100%;
-    font-family: "Arial", sans-serif;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    overflow: hidden;
-    background: linear-gradient(135deg, #ffafbd, #ffc3a0);
-    position: relative;
-  }
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: "Arial", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background: linear-gradient(135deg, #a8e6cf, #56ab2f); /* зелёный градиент */
+  position: relative;
+}
+
   
   .card {
     background: rgba(255, 255, 255, 0.9);
